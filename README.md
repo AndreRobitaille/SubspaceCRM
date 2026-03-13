@@ -1,0 +1,2 @@
+# SubspaceCRM
+People-centric CRM
